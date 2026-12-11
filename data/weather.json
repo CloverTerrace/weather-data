@@ -1,7 +1,7 @@
 {
   "stationID": "KPAALIQU74",
-  "obsTimeLocal": "2026-12-11 03:43:39",
-  "obsTimeUtc": "2026-12-11T08:43:39Z",
+  "obsTimeLocal": "2026-12-11 03:44:08",
+  "obsTimeUtc": "2026-12-11T08:44:08Z",
   "neighborhood": [
     "Clover Terrace",
     "Aliquippa"
@@ -10,12 +10,12 @@
   "winddir": null,
   "uv": 0,
   "solarRadiation": null,
-  "temp": 32.18,
-  "heatIndex": 32.18,
-  "windChill": 32.18,
-  "dewpt": 31.17,
+  "temp": 32.0,
+  "heatIndex": 32.0,
+  "windChill": 32.0,
+  "dewpt": 30.99,
   "windSpeed": 0.0,
-  "windGust": 0.0,
+  "windGust": 1.12,
   "pressure": 29.75,
   "pressureAbsolute": 28.75,
   "precipRate": 0.0,
