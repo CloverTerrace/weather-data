@@ -1,7 +1,7 @@
 {
   "stationID": "KPAALIQU74",
-  "obsTimeLocal": "2026-12-11 00:00:04",
-  "obsTimeUtc": "2026-12-11T05:00:04Z",
+  "obsTimeLocal": "2026-12-11 00:00:32",
+  "obsTimeUtc": "2026-12-11T05:00:32Z",
   "neighborhood": [
     "Clover Terrace",
     "Aliquippa"
@@ -19,7 +19,7 @@
   "pressure": 29.75,
   "pressureAbsolute": 28.75,
   "precipRate": 0.0,
-  "precipTotal": 0.0,
+  "precipTotal": null,
   "precipTotalWeek": 0.27,
   "precipTotalMonth": 0.33,
   "precipTotalYear": 10.45,
