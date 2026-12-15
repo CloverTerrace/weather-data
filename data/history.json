@@ -1,18 +1,5 @@
 [
   {
-    "time": "2026-10-26 14:50:00",
-    "temp": 69.2,
-    "humidity": 41.86,
-    "windSpeed": 3.43,
-    "windGust": 7.16,
-    "winddir": 337.96,
-    "pressure": 30.26,
-    "pressureAbsolute": 29.31,
-    "solarRadiation": null,
-    "uv": 2.0,
-    "precipRate": 0.0
-  },
-  {
     "time": "2026-10-26 14:55:00",
     "temp": 69.52,
     "humidity": 41.49,
@@ -187194,6 +187181,19 @@
     "windGust": 6.71,
     "winddir": 306.88,
     "pressure": 29.7,
+    "pressureAbsolute": 28.72,
+    "solarRadiation": null,
+    "uv": 0.0,
+    "precipRate": 0.0
+  },
+  {
+    "time": "2026-12-15 14:10:00",
+    "temp": 39.8,
+    "humidity": 87.68,
+    "windSpeed": 4.29,
+    "windGust": 6.04,
+    "winddir": 304.43,
+    "pressure": 29.71,
     "pressureAbsolute": 28.72,
     "solarRadiation": null,
     "uv": 0.0,
